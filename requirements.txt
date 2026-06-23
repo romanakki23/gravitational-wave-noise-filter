@@ -1,0 +1,9 @@
+numpy
+scipy
+pandas
+matplotlib
+torch
+gwpy
+pycbc
+h5py
+jupyter

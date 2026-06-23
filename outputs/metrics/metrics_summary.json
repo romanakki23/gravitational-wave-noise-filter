@@ -1,0 +1,14 @@
+{
+  "heldout_events": 20,
+  "mean_snr_improvement_db": 7.531009674072266,
+  "median_snr_improvement_db": 7.456928253173828,
+  "mean_reconstruction_mse": 0.007606073748320341,
+  "mean_noise_power_reduction_pct": 82.1447525024414,
+  "verification_targets": {
+    "SNR improvement": ">= 3 dB",
+    "Reconstruction MSE": "< 0.05 normalised",
+    "Noise power reduction": ">= 40%"
+  },
+  "passes_all_demo_targets": true,
+  "scope_note": "Metrics are from a synthetic GW-like demo dataset bundled for offline reproducibility. The codebase includes a GWOSC/GWTC loader for real strain data when internet access and GWPy/PyCBC are available."
+}
